@@ -50,7 +50,7 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.perf-hal.ver=3.0 \
     ro.vendor.extension_library=libqti-perfd-client.so \
     ro.vendor.perf.scroll_opt=true \
-    ro.vendor.qspm.enable=true \
+    ro.vendor.qspm.enable=false \
     vendor.perf.framepacing.enable=1
 
 ifeq (,$(filter 4.4 4.9 4.14, $(TARGET_KERNEL_VERSION)))
